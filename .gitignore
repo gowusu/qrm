@@ -1,0 +1,17 @@
+# No data in this repository
+*.sav
+*.dta
+*.csv
+
+# No book / documents / slides
+*.docx
+*.pptx
+*.pdf
+
+# Generated output
+figures/
+*.png
+*.Rdata
+.Rhistory
+.RData
+.Rproj.user/
